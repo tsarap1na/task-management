@@ -1,0 +1,44 @@
+### 1. Make project
+POST http://localhost:3000/projects
+Content-Type: application/json
+
+{
+  "name": "Frontend Course",
+  "description": "Tasks for the frontend development course"
+}
+
+### 2. Get all projects
+GET http://localhost:3000/projects
+
+### 3. Get project by id
+GET http://localhost:3000/projects/9448984e-ac06-4b70-98d5-8c5d03187792
+
+### 4. Make a task
+POST http://localhost:3000/tasks
+Content-Type: application/json
+
+{
+  "projectId": "9448984e-ac06-4b70-98d5-8c5d03187792",
+  "title": "task 3",
+  "description": "task 3 description",
+  "status": "todo",
+  "priority": 2
+}
+
+### 5. Get all tasks
+GET http://localhost:3000/tasks
+
+### 6. Task filter
+GET http://localhost:3000/tasks?status=todo&priority=2
+
+### 7. Get task by id
+GET http://localhost:3000/tasks/cb6e7d8b-c47b-4c86-9a54-754f47b37f2d
+
+### 8. Validation check
+POST http://localhost:3000/projects
+Content-Type: application/json
+
+{
+  "name": "ab",
+  "description": "short"
+}
